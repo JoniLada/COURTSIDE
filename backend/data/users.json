@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "name": "Test Coach",
+        "email": "coach@courtside.com",
+        "password": "$2b$10$yhorX.WszNXkL39/68uefuOFDXkiggdrmD4sVvies4z54v3fWFbou",
+        "role": "coach"
+    },
+    {
+        "id": 2,
+        "name": "Test Player",
+        "email": "player@courtside.com",
+        "password": "$2b$10$JSTyYUH9eGY77KkHBHNVX.YXikYiR9.47fQv74PaWRTXbG..bjjEi",
+        "role": "player"
+    },
+    {
+        "id": 3,
+        "name": "Joni Lada",
+        "email": "jonilada@hotmail.com",
+        "password": "$2b$10$4Ibk033V.PO5RO3/RGtrqe61XU4f8uDcc3hCj2b8d.VxwjeFaKEFi",
+        "role": "player"
+    },
+    {
+        "id": 4,
+        "name": "Samien Hoxhaj",
+        "email": "samienhoxhaj@gmail.com",
+        "password": "$2b$10$xlXUKR9xZyaPiKgRUVAH0OEhLRuzBuwCOzUk/plO/BJWRuX/ILPO6",
+        "role": "coach"
+    },
+    {
+        "id": 5,
+        "name": "Gers Kroni",
+        "email": "gerskroni@gmail.com",
+        "password": "$2b$10$rk5DGOVZxFAtaoqc0uvEZ.9psgGDuN.pBmxLXBS.IEQde/gEXHnPi",
+        "role": "player"
+    },
+    {
+        "id": 6,
+        "name": "Alen Elbasani",
+        "email": "alenelbasani@gmail.com",
+        "password": "$2b$10$wMX3jO0dilTH9H8Z/1nQr.sCmXJntf4COZ8NQBFtDSHEz01cWQQR6",
+        "role": "player"
+    },
+    {
+        "id": 7,
+        "name": "Klersi Bushati",
+        "email": "klersibushati@hotmail.com",
+        "password": "$2b$10$wl/8E8tNof4H8pcU89UhkucPwyc5R/4iNzVL641HZKPtKZsmNFIGq",
+        "role": "coach"
+    }
+]

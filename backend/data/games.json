@@ -1,0 +1,48 @@
+[
+    {
+        "id": 1,
+        "homeTeam": "Vllaznia",
+        "awayTeam": "Tirana",
+        "date": "2026-11-27",
+        "homeScore": 0,
+        "awayScore": 0
+    },
+    {
+        "id": 2,
+        "homeTeam": "Vllaznia",
+        "awayTeam": "Tirana",
+        "date": "2026-11-28",
+        "homeScore": 82,
+        "awayScore": 76
+    },
+    {
+        "id": 3,
+        "teamId": 1,
+        "homeTeam": "Vllaznia",
+        "awayTeam": "Tirana",
+        "date": "2026-12-05",
+        "homeScore": 82,
+        "awayScore": 76,
+        "status": "completed"
+    },
+    {
+        "id": 4,
+        "teamId": 1,
+        "homeTeam": "Vllaznia",
+        "awayTeam": "Partizani",
+        "date": "2026-12-10",
+        "homeScore": 90,
+        "awayScore": 84,
+        "status": "completed"
+    },
+    {
+        "id": 5,
+        "teamId": 4,
+        "homeTeam": "Testing Eagles",
+        "awayTeam": "Vllaznia",
+        "date": "2026-12-12",
+        "homeScore": 83,
+        "awayScore": 69,
+        "status": "completed"
+    }
+]

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Coach Dashboard | COURTSIDE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>COURTSIDE</h2>
+        <button id="logout-button">LOG OUT</button>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <h1>COACH DASHBOARD</h1>
+        <p>Welcome back, <span id="user-name">Coach</span>.</p>
+
+        <section class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <h2>MY TEAM</h2>
+                <p>View and manage your basketball teams.</p>
+                <button onclick="document.getElementById('my-teams-section').scrollIntoView({ behavior: 'smooth' })">
+                    Manage Team
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>ROSTER</h2>
+                <p>Manage your players and team members.</p>
+                <button onclick="document.getElementById('roster-section').scrollIntoView({ behavior: 'smooth' })">
+                    Manage Roster
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>GAMES</h2>
+                <p>Record official games and player statistics.</p>
+                <button onclick="document.getElementById('games-section').scrollIntoView({ behavior: 'smooth' })">
+                    Manage Games
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>PERFORMANCE</h2>
+                <p>Review your team's performance.</p>
+                <button onclick="document.getElementById('performance-section').scrollIntoView({ behavior: 'smooth' })">
+                    View Statistics
+                </button>
+            </div>
+
+        </section>
+
+        <section class="roster-section" id="my-teams-section">
+
+            <h2>MY TEAMS & ROSTERS</h2>
+
+            <div id="teams-container">
+                <p>Loading your teams...</p>
+            </div>
+
+            <div class="create-team-wrapper">
+
+                <button type="button" id="show-create-team">
+                    + CREATE NEW TEAM
+                </button>
+
+                <div id="create-team-form-container" style="display: none;">
+
+                    <h3>CREATE A NEW TEAM</h3>
+
+                    <form id="create-team-form">
+
+                        <input
+                            type="text"
+                            id="team-name"
+                            placeholder="Enter your team name"
+                            required
+                        >
+
+                        <button type="submit">CREATE TEAM</button>
+
+                    </form>
+
+                    <p id="create-team-message"></p>
+
+                </div>
+
+            </div>
+
+            <section class="roster-section" id="roster-section">
+
+                <h2>TEAM ROSTERS</h2>
+
+                <p>View the players registered in each of your teams.</p>
+
+                <div id="roster-container">
+                    <p>Loading your rosters...</p>
+                </div>
+
+            </section>
+
+        </section>
+
+        <section class="roster-section" id="games-section">
+
+            <h2>GAME MANAGEMENT</h2>
+
+            <p>View and manage your team's games.</p>
+
+            <div id="games-container">
+                <p>Loading your games...</p>
+            </div>
+
+        </section>
+
+        <section class="roster-section" id="performance-section">
+
+            <h2>TEAM PERFORMANCE</h2>
+
+            <p>Analyse your team's individual player performances.</p>
+
+            <div id="performance-container">
+                <p>Select a team to view player statistics.</p>
+            </div>
+
+        </section>
+
+        <section class="create-game-section" id="create-game-section">
+
+            <h2>CREATE A GAME</h2>
+            <p>Schedule an official game for one of your teams.</p>
+
+            <form id="create-game-form">
+
+                <select id="game-team" required>
+                    <option value="">Select your team</option>
+                </select>
+
+                <input
+                    type="text"
+                    id="away-team"
+                    placeholder="Opponent team name"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="game-date"
+                    required
+                >
+
+                <button type="submit">CREATE GAME</button>
+
+            </form>
+
+            <p id="create-game-message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/coach-dashboard.js"></script>
+
+</body>
+
+</html>

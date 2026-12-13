@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Details | COURTSIDE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h1>COURTSIDE</h1>
+        <button id="back-dashboard-button">
+            BACK TO DASHBOARD
+        </button>
+    </nav>
+
+    <main class="game-details-page">
+
+        <section id="game-header">
+            <p>LOADING GAME DETAILS...</p>
+        </section>
+
+        <section id="box-score-section">
+
+            <h2>BOX SCORE</h2>
+
+            <div id="box-score-container">
+                <p>Loading box score...</p>
+            </div>
+
+        </section>
+
+        <section id="record-stats-section">
+
+            <h2>RECORD PLAYER STATISTICS</h2>
+
+            <p>Enter individual player performance for this game.</p>
+
+            <form id="record-stats-form">
+
+                <label for="stats-player">SELECT PLAYER</label>
+
+                <select id="stats-player" required>
+                    <option value="">Select a player</option>
+                </select>
+
+                <div class="stats-form-grid">
+
+                    <div>
+                        <label>Field Goals Made</label>
+                        <input type="number" id="fgm" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Field Goals Attempted</label>
+                        <input type="number" id="fga" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Three Pointers Made</label>
+                        <input type="number" id="tpm" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Three Pointers Attempted</label>
+                        <input type="number" id="tpa" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Free Throws Made</label>
+                        <input type="number" id="ftm" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Free Throws Attempted</label>
+                        <input type="number" id="fta" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Offensive Rebounds</label>
+                        <input type="number" id="oreb" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Defensive Rebounds</label>
+                        <input type="number" id="dreb" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Assists</label>
+                        <input type="number" id="assists" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Steals</label>
+                        <input type="number" id="steals" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Blocks</label>
+                        <input type="number" id="blocks" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Turnovers</label>
+                        <input type="number" id="turnovers" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Personal Fouls</label>
+                        <input type="number" id="personal-fouls" min="0" required>
+                    </div>
+
+                    <div>
+                        <label>Minutes Played</label>
+                        <input type="number" id="minutes-played" min="0" max="48" required>
+                    </div>
+
+                </div>
+
+                <button type="submit">SAVE PLAYER STATISTICS</button>
+
+                <p id="stats-message"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="js/game-details.js"></script>
+
+</body>
+
+</html>

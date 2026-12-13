@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Player Dashboard | COURTSIDE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>COURTSIDE</h2>
+        <button id="logout-button">LOG OUT</button>
+    </nav>
+
+    <main class="dashboard-container">
+
+        <h1>PLAYER DASHBOARD</h1>
+        <p>Welcome back, <span id="user-name">Player</span>.</p>
+
+        <section class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <h2>MY PROFILE</h2>
+                <p>View and update your basketball profile.</p>
+                <button onclick="openPlayerProfile()">My Profile</button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>MY TEAM</h2>
+                <p>Join a team and connect with your teammates.</p>
+                <button onclick="document.getElementById('find-team-section').scrollIntoView({ behavior: 'smooth' })">
+                    Find a Team
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>MY GAMES</h2>
+                <p>Record your personal games and performances.</p>
+                <button onclick="document.getElementById('player-games-section').scrollIntoView({ behavior: 'smooth' })">
+                    View Games
+                </button>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>MY STATISTICS</h2>
+                <p>Track your points, rebounds, assists and more.</p>
+                <button onclick="openPlayerStatistics()">View Statistics</button>
+            </div>
+
+        </section>
+
+        <section class="player-team-section">
+
+            <h2>MY CURRENT TEAM</h2>
+
+            <div id="player-team-container">
+                <p>Loading your team...</p>
+            </div>
+
+        </section>
+
+        <section class="find-team-section" id="find-team-section">
+
+            <h2>FIND A TEAM</h2>
+
+            <p>Discover basketball teams registered on COURTSIDE.</p>
+
+            <div id="available-teams-container">
+                <p>Loading available teams...</p>
+            </div>
+
+        </section>
+
+        <section class="join-team-section">
+
+            <h2>JOIN A TEAM</h2>
+            <p>Enter the joining code provided by your coach.</p>
+
+            <form id="join-team-form">
+
+                <input
+                    type="text"
+                    id="joining-code"
+                    placeholder="Enter joining code"
+                    required
+                >
+
+                <button type="submit">JOIN TEAM</button>
+
+            </form>
+
+            <p id="join-team-message"></p>
+
+        </section>
+
+        <section class="player-games-section" id="player-games-section">
+
+            <h2>MY GAMES</h2>
+
+            <p>View your team's scheduled and completed games.</p>
+
+            <div id="player-games-container">
+                <p>Loading your games...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/player-dashboard.js"></script>
+
+</body>
+
+</html>

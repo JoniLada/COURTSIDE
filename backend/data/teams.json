@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "name": "Vllaznia",
+        "coachId": 1,
+        "joiningCode": "VB6QDD",
+        "players": [
+            4,
+            5
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Berlin Eagles",
+        "coachId": 1,
+        "joiningCode": "RV9ARX",
+        "players": []
+    },
+    {
+        "id": 3,
+        "name": "Shkodra Lions",
+        "coachId": 1,
+        "joiningCode": "U3NVKJ",
+        "players": []
+    },
+    {
+        "id": 4,
+        "name": "Testing Eagles",
+        "coachId": 7,
+        "joiningCode": "A4S4YP",
+        "players": [
+            6
+        ]
+    }
+]

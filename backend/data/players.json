@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "name": "Joni Lada",
+        "position": "Point Guard",
+        "team": "Vllaznia"
+    },
+    {
+        "id": 2,
+        "name": "Samien Hoxhaj",
+        "position": "Center",
+        "team": "Vllaznia"
+    },
+    {
+        "id": 3,
+        "name": "Player 1",
+        "position": "Shooting Guard",
+        "team": "Berlin"
+    },
+    {
+        "id": 4,
+        "userId": 3,
+        "name": "Joni Lada",
+        "position": "Point Guard",
+        "team": "Vllaznia"
+    },
+    {
+        "id": 5,
+        "userId": 5,
+        "name": "Gers Kroni",
+        "position": "Shooting Guard",
+        "team": "Vllaznia"
+    },
+    {
+        "id": 6,
+        "userId": 6,
+        "name": "Alen Elbasani",
+        "position": "Center",
+        "team": "Testing Eagles"
+    }
+]

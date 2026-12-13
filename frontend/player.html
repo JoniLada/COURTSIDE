@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>COURTSIDE | Player Profile</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">COURTSIDE<span>.</span></div>
+
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="player-profile">
+
+            <p>PLAYER PROFILE</p>
+
+            <h1 id="player-name">Loading player...</h1>
+
+            <div class="profile-details" id="statistics">
+
+                <p>POSITION: <span id="player-position"></span></p>
+
+                <p>TEAM: <span id="player-team"></span></p>
+
+                <p>PLAYER ID: <span id="player-id"></span></p>
+
+            </div>
+
+            <div class="profile-statistics">
+
+                <div class="section-heading">
+                    <p>PERFORMANCE OVERVIEW</p>
+                    <h2>PLAYER <span>STATISTICS.</span></h2>
+                </div>
+
+                <div class="statistics-container">
+
+                    <div class="stat-card">
+                        <p>POINTS PER GAME</p>
+                        <h2 id="player-ppg">--</h2>
+                        <span>PPG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>REBOUNDS PER GAME</p>
+                        <h2 id="player-rpg">--</h2>
+                        <span>RPG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>ASSISTS PER GAME</p>
+                        <h2 id="player-apg">--</h2>
+                        <span>APG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>FIELD GOAL PERCENTAGE</p>
+                        <h2 id="player-fg">--</h2>
+                        <span>FG%</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>THREE-POINT PERCENTAGE</p>
+                        <h2 id="player-3p">--</h2>
+                        <span>3P%</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>FREE THROW PERCENTAGE</p>
+                        <h2 id="player-ft">--</h2>
+                        <span>FT%</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>STEALS PER GAME</p>
+                        <h2 id="player-spg">--</h2>
+                        <span>SPG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>BLOCKS PER GAME</p>
+                        <h2 id="player-bpg">--</h2>
+                        <span>BPG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>TURNOVERS PER GAME</p>
+                        <h2 id="player-tpg">--</h2>
+                        <span>TPG</span>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>MINUTES PER GAME</p>
+                        <h2 id="player-mpg">--</h2>
+                        <span>MPG</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="performance-chart">
+
+                <div class="section-heading">
+                    <p>PERFORMANCE ANALYSIS</p>
+                    <h2>POINTS <span>OVER TIME.</span></h2>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="points-chart"></canvas>
+                </div>
+
+            </div>
+
+            <div class="performance-chart">
+
+                <div class="section-heading">
+                    <p>PERFORMANCE ANALYSIS</p>
+                    <h2>REBOUNDS & <span>ASSISTS.</span></h2>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="rebounds-assists-chart"></canvas>
+                </div>
+
+            </div>
+
+            <div class="game-history">
+
+                <div class="section-heading">
+                    <p>PLAYER PERFORMANCE</p>
+                    <h2>GAME <span>HISTORY.</span></h2>
+                </div>
+
+                <div id="game-list">
+                    <p>No games recorded yet.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/player.js"></script>
+
+</body>
+
+</html>
