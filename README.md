@@ -55,7 +55,21 @@ COURTSIDE/
 │   ├── css/
 │   │   └── style.css
 │   ├── js/
-│   └── HTML pages
+│   │   ├── coach-dashboard.js
+│   │   ├── game-details.js
+│   │   ├── login.js
+│   │   ├── player-dashboard.js
+│   │   ├── player.js
+│   │   ├── register.js
+│   │   └── script.js
+│   ├── coach-dashboard.html
+│   ├── game-details.html
+│   ├── index.html
+│   ├── login.html
+│   ├── player-dashboard.html
+│   ├── player.html
+│   └── register.html
+├── .gitignore
 ├── package.json
 ├── package-lock.json
 └── README.md
